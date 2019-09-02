@@ -28,6 +28,8 @@
     - [모든 나눔 미완료 게시물 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-나눔-미완료-게시물-조회)
     - [모든 나눔 완료 게시물 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-나눔-완료-게시물-조회)
     - [모든 나눔 신청자 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-나눔-신청자-조회)
+    - [받은 나눔 게시물 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/받은-나눔-게시물-조회)
+
 
 - QR인증(QRCode)
 
