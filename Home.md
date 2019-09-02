@@ -37,7 +37,7 @@ https://xxx.xxx.xxx.xxx(미정)
 
 # QR인증(QRCode)
 
-### [QR 인증 목록](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/QR-인증-목록)
+### [QR 인증 목록 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/QR-인증-목록)
 ### [QR 인증 하기](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/QR-인증-하기)
 
 # 별점(Rating)
