@@ -43,6 +43,7 @@ https://xxx.xxx.xxx.xxx(미정)
 # 별점(Rating)
 
 ### [별점 주기](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/별점-주기)
+### [별점 보기](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/별점-보기)
 
 # 신고(Complain)
 
