@@ -32,8 +32,7 @@ https://xxx.xxx.xxx.xxx(미정)
 ### [나눔 신청](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/나눔-신청)
 ### [모든 나눔 미완료 게시물 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-나눔-미완료-게시물-조회)
 ### [모든 나눔 완료 게시물 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-나눔-완료-게시물-조회)
-### [나눔 미완료 게시물 상세 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/나눔-미완료-게시물-상세-조회)
-### [나눔 완료 게시물 상세 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/나눔-완료-게시물-상세-조회)
+### [모든 나눔 신청자 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-나눔-신청자-조회)
 
 # QR인증(QRCode)
 
