@@ -20,7 +20,7 @@ https://xxx.xxx.xxx.xxx(미정)
 ### [게시물 상세 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/게시물-상세-조회)
 ### [게시물 수정](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/게시물-수정)
 ### [게시물 삭제](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/게시물-삭제)
-### [QR 인증 목록 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/QR-인증-목록)
+### [QR 인증 목록 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/QR-인증-목록-조회)
 
 # 쪽지(Note)
 
