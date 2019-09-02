@@ -5,7 +5,7 @@
 # Request
 
 ## URL
-[GET] ~/qrcode
+[GET] ~/post/qrcode
 
 ## Header
 | 메소드 | 파라미터 | 설명 |
