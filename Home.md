@@ -18,8 +18,32 @@ https://xxx.xxx.xxx.xxx(미정)
 ### [모든 게시물 필터 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-게시물-필터-조회)
 ### [마감 임박 게시물 필터 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/마감-임박-게시물-필터-조회)
 ### [게시물 상세 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/게시물-상세-조회)
+### [게시물 수정](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/게시물-수정)
+### [게시물 삭제](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/게시물-삭제)
 
 # 쪽지(Note)
 
 ### [쪽지 보내기](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/쪽지-보내기)
 ### [특정 유저와의 쪽지 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/특정-유저와의-쪽지-조회)
+### [전체 쪽지 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/전체-쪽지-조회)
+
+# 나눔(Share)
+
+### [나눔 신청](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/나눔-신청)
+### [모든 나눔 미완료 게시물 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-나눔-미완료-게시물-조회)
+### [모든 나눔 완료 게시물 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/모든-나눔-완료-게시물-조회)
+### [나눔 미완료 게시물 상세 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/나눔-미완료-게시물-상세-조회)
+### [나눔 완료 게시물 상세 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/나눔-완료-게시물-상세-조회)
+
+# QR인증(QRCode)
+
+### [QR 인증 목록](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/QR-인증-목록)
+### [QR 인증 하기](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/QR-인증-하기)
+
+# 별점(Rating)
+
+### [별점 주기](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/별점-주기)
+
+# 신고(Complain)
+
+### [신고](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/신고)
