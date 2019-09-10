@@ -8,6 +8,8 @@ https://xxx.xxx.xxx.xxx(미정)
 >전체 쪽지 조회 -> Response Body -> (data의 messages에 unreadCount 추가)
 
 >게시물 등록 -> Request Body -> (카테고리 선택 시 여러 개의 카테고리를 등록하고 싶을 때 ,를 붙여서 뒤에 데이터를 넣어주어야 함 ex) “상의, 원피스“)
+
+>홈 화면 조회 -> Response Body -> (data에 isNewMessage 추가)
 ---------------------
 
 # 유저(User)
