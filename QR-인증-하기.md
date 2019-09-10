@@ -20,11 +20,11 @@
 |decode|String   |qrcode decode 값|
 
 ```
-{
-	"decode" : "userIdx=3, postIdx=11"
-}
+"{
+            userIdx: 2,
+            postIdx: 41
+        }"
 ```
-*서버에서는 ","를 기준으로 userIdx와 postIdx를 파싱한 후 인증에 대한 판단을 합니다.
 
 ***
 
