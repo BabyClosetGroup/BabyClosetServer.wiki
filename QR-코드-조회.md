@@ -25,7 +25,7 @@ postIdx는 각 게시물마다 부여된 인덱스 값입니다.
 {
     "status": 200,
     "success": true,
-    "message": "게시물 상세 조회 성공",
+    "message": "qr코드 조회 성공",
     "data": {
             "postIdx": 11,
             "postTitle": "상큼한 주황색 상의 옷입니다",
