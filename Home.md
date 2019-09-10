@@ -10,7 +10,8 @@ https://xxx.xxx.xxx.xxx(미정)
 >게시물 등록 -> Request Body -> (카테고리 선택 시 여러 개의 카테고리를 등록하고 싶을 때 ,를 붙여서 뒤에 데이터를 넣어주어야 함 ex) “상의, 원피스“)
 
 >홈 화면 조회 -> Response Body -> (data에 isNewMessage 추가)
->qr인증하기-> Request Body -> (userIdx와 postIdx를 json 요소로하는 json을 감싼 문자열로 변경함) (edited) 
+
+>qr인증하기-> Request Body -> (userIdx와 postIdx를 json 요소로하는 json을 감싼 문자열로 변경함)
 ---------------------
 
 # 유저(User)
