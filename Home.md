@@ -3,6 +3,12 @@ BASE URL
 https://xxx.xxx.xxx.xxx(미정)
 --------------
 
+# 업데이트 내역
+
+>api 수정 -> 전체 쪽지 조회 -> Response Body -> (data의 messages에 unreadCount 추가)
+
+---------------------
+
 # 유저(User)
 
 ### [회원가입](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/회원가입)
