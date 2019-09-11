@@ -20,10 +20,7 @@
 |decode|String   |qrcode decode 값|
 
 ```
-"{
-            userIdx: 2,
-            postIdx: 41
-        }"
+"userIdx: 2, postIdx: 41"
 ```
 
 ***
