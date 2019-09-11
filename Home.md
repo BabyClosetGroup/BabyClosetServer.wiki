@@ -18,6 +18,9 @@ https://xxx.xxx.xxx.xxx(미정)
 >마감 임박 게시물 필터 조회, 모든 게시물 필터 조회 -> 실패 케이스 -> (age, cloth, area를 입력하지 않은 경우 추가)
 
 >게시물 상세 조회 -> Response Body -> (data에 isNewMessage 추가)
+
+>qr인증 목록 조회 -> Response Body -> (data의 allPost에서 postName -> postTitle로 key값 변경)
+
 ---------------------
 
 # 유저(User)
