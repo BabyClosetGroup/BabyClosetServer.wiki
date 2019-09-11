@@ -25,6 +25,8 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >모든 나눔 미완료 게시물 조회, 모든 나눔 신청자 조회 -> Response Body -> (data에 postTitle key 추가)
 
+>받은 나눔 게시물 조회 -> Response Body -> (data에 receiverIdx -> senderIdx, receiverNickname -> senderNickname으로 변경)
+
 ---------------------
 
 # 유저(User)
