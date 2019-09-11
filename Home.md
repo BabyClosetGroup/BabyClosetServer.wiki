@@ -21,6 +21,9 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >qr인증 목록 조회 -> Response Body -> (data의 allPost에서 postName -> postTitle로 key값 변경)
 
+>전체 쪽지 조회 -> Response Body -> (data의 key들의 순서 변경 그리고 lastNote -> lastContent로 key값 변경)
+
+
 ---------------------
 
 # 유저(User)
