@@ -29,13 +29,13 @@
         "allPost": [
             {
                 "postIdx" : 27,
-                "postName" : "3-6 개월 줄무늬 점프수트",
+                "postTitle" : "3-6 개월 줄무늬 점프수트",
                 "mainImage" : "https://sopt24server.s3.ap-northeast-2.amazonaws.com/1567341981635.jpeg",
                 "areaName" : "서초구"
             },
             {
                 "postIdx" : 28,
-                "postName" : "[여아] 투피스 나눔",
+                "postTitle" : "[여아] 투피스 나눔",
                 "mainImage" : "https://sopt24server.s3.ap-northeast-2.amazonaws.com/1567341981636.jpeg",
                 "areaName" : "동대문구"
             }
