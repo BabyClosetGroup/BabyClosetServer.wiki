@@ -16,6 +16,8 @@ https://xxx.xxx.xxx.xxx(미정)
 >프로필 수정-> Request Body -> (req.body.userId, req.body.username 삭제 그리고 실패 케이스 중 이미 등록된 아이디 경우 삭제)
 
 >마감 임박 게시물 필터 조회, 모든 게시물 필터 조회 -> 실패 케이스 -> (age, cloth, area를 입력하지 않은 경우 추가)
+
+>게시물 상세 조회 -> Response Body -> (data에 isNewMessage 추가)
 ---------------------
 
 # 유저(User)
