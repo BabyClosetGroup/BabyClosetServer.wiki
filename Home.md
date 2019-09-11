@@ -11,7 +11,7 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >홈 화면 조회 -> Response Body -> (data에 isNewMessage 추가)
 
->qr인증하기-> Request Body -> (userIdx와 postIdx를 json 요소로하는 json을 감싼 문자열로 변경함)
+>qr인증하기-> Request Body -> (decode에 해당하는 문자열의 형식이 바뀜)
 ---------------------
 
 # 유저(User)
