@@ -23,6 +23,7 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >전체 쪽지 조회 -> Response Body -> (data의 key들의 순서 변경 그리고 lastNote -> lastContent로 key값 변경)
 
+>모든 나눔 미완료 게시물 조회, 모든 나눔 신청자 조회 -> Response Body -> (data에 postTitle key 추가)
 
 ---------------------
 
