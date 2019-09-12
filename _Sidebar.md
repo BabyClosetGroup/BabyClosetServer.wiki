@@ -3,6 +3,7 @@
     - [회원가입](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/회원가입)
     - [로그인](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/로그인)
     - [프로필 수정](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/프로필-수정)
+    - [프로필 조회](https://github.com/BabyClosetGroup/BabyClosetServer/wiki/프로필-조회)
 
 - 게시물(Post)
 
