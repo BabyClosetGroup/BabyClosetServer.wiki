@@ -29,6 +29,7 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >프로필 조회 api 추가
 
+>별점 주기 -> Request Body -> (넘겨 주어야 할 값 중 postIdx도 추가함)
 ---------------------
 
 # 유저(User)
