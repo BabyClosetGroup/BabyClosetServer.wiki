@@ -27,6 +27,8 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >받은 나눔 게시물 조회 -> Response Body -> (data에 receiverIdx -> senderIdx, receiverNickname -> senderNickname으로 변경)
 
+>프로필 조회 api 추가
+
 ---------------------
 
 # 유저(User)
