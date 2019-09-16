@@ -30,6 +30,14 @@ https://xxx.xxx.xxx.xxx(미정)
 >프로필 조회 api 추가
 
 >별점 주기 -> Request Body -> (넘겨 주어야 할 값 중 postIdx도 추가함)
+
+>프로필 조회 -> 마이 페이지 get 요청에 해당하는 api로 만들었음
+
+>게시물과 관련된 api 모두 areaname 바꾸었음
+
+>나눔 관련된 api 모두 areaname 바꾸고 response data에 해당하는 순서도 바꾸고 key값도 바꾸었음(ex isRated -> senderIsRated 등으로 바꿈)
+
+> 별점 보기, 나눔 신청자 조회에서 회원 프로필 이미지 필드 추가되었음
 ---------------------
 
 # 유저(User)
