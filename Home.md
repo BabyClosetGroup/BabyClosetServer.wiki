@@ -13,6 +13,8 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >게시물과 관련된 api 모두 areaname 바꾸었음
 
+>전체 쪽지함 unreadCount +3 -> 3으로 바꿈
+
 >나눔 관련된 api 모두 areaname 바꾸고 response data에 해당하는 순서도 바꾸고 key값도 바꾸었음(ex isRated -> senderIsRated 등으로 바꿈)
 
 > 별점 보기, 나눔 신청자 조회에서 회원 프로필 이미지 필드 추가되었음
