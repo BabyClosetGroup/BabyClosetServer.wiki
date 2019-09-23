@@ -5,8 +5,6 @@ https://xxx.xxx.xxx.xxx(미정)
 
 # 업데이트 내역
 
->프로필 조회 api 추가
-
 >특정인과의 쪽지 -> fail(실패한 경우) 추가, 만약에 userIdx에 해당하는 user가 없을 경우 bad request 에러 처리
 
 >전체 쪽지 조회 -> response body에서 data에서 messages -> getNotes로 바꿈
