@@ -7,19 +7,10 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >프로필 조회 api 추가
 
->별점 주기 -> Request Body -> (넘겨 주어야 할 값 중 postIdx도 추가함)
+>특정인과의 쪽지 -> fail(실패한 경우) 추가, 만약에 userIdx에 해당하는 user가 없을 경우 bad request 에러 처리
 
->프로필 조회 -> 마이 페이지 get 요청에 해당하는 api로 만들었음
+>전체 쪽지 조회 -> response body에서 data에서 messages -> getNotes로 바꿈
 
->게시물과 관련된 api 모두 areaname 바꾸었음
-
->전체 쪽지함 unreadCount +3 -> 3으로 바꿈
-
->나눔 관련된 api 모두 areaname 바꾸고 response data에 해당하는 순서도 바꾸고 key값도 바꾸었음(ex isRated -> senderIsRated 등으로 바꿈)
-
-> 별점 보기, 나눔 신청자 조회에서 회원 프로필 이미지 필드 추가되었음
-
-> 나눔 완료 게시물 리스트, 받은 상품 리스트에서 상품명 추가했음
 ---------------------
 
 # 유저(User)
