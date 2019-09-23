@@ -11,6 +11,9 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >게시물 등록 -> 성공 시 response body에 data -> postIdx 추가
 
+>받은 나눔 게시물 조회 -> 성공 시 response body에 data -> rating 추가
+
+>모든 나눔 완료 게시물 조회 -> 성공 시 response body에 data -> rating 추가
 
 ---------------------
 
