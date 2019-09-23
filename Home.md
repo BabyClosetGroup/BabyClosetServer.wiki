@@ -9,6 +9,9 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >전체 쪽지 조회 -> response body에서 data에서 messages -> getNotes로 바꿈
 
+>게시물 등록 -> 성공 시 response body에 data -> postIdx 추가
+
+
 ---------------------
 
 # 유저(User)
