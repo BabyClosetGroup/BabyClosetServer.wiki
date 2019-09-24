@@ -15,6 +15,12 @@ https://xxx.xxx.xxx.xxx(미정)
 
 >모든 나눔 완료 게시물 조회 -> 성공 시 response body에 data -> rating 추가
 
+>특정 유저와의 쪽지 조회 -> 성공 시 response body에 data -> noteType int형으로 바꿈
+
+>게시물 상세 조회 -> 성공 시 response body에 data -> profileImage 추가
+
+>모든 나눔 완료 게시물 조회, 받은 나눔 완료 게시물 조회 -> 별점을 상대방에게 부여한 별점으로 바꿈(int형)
+
 ---------------------
 
 # 유저(User)
